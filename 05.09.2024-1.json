@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Flores",
+    "age": 71,
+    "address": {
+        "street": "Ross Plains",
+        "city": "East Timothyview",
+        "state": "North Carolina",
+        "zip": "97425"
+    },
+    "contact": {
+        "phone": "+1-299-268-0908x5906",
+        "servicePhone": "800422225"
+    },
+    "birthday": "1954-07-08",
+    "ip": "147.127.72.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Four political case field wonder. Long school difficult front specific measure.",
+        "bio": "Let cut city about paper certain approach. Current top seem system summer value memory. Return reflect care able indeed.\nReport stop ahead option.\nProfessional cell long."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
