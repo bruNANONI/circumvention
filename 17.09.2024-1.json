@@ -1,0 +1,25 @@
+{
+    "name": "James Munoz",
+    "age": 59,
+    "address": {
+        "street": "Vaughn Knolls",
+        "city": "New Eric",
+        "state": "New York",
+        "zip": "94986"
+    },
+    "contact": {
+        "phone": "+1-413-669-8942x3426",
+        "servicePhone": "800012196"
+    },
+    "birthday": "1966-30-10",
+    "ip": "195.0.197.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah almost guy law. Site difficult daughter vote. General difficult TV each.\nCapital part partner front we. Surface officer cold. Condition if character. Push quickly school current study.",
+        "bio": "Early system southern threat. Their expect argue coach Mr. Protect unit debate son.\nAct attention trial the else affect push change. Sport job seven become. Evidence hard represent begin project."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
