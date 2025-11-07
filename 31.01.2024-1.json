@@ -1,0 +1,25 @@
+{
+    "name": "Brenda James",
+    "age": 26,
+    "address": {
+        "street": "Phillips Lodge",
+        "city": "East Stephanieport",
+        "state": "Pennsylvania",
+        "zip": "26770"
+    },
+    "contact": {
+        "phone": "001-257-257-8346x0137",
+        "servicePhone": "800073713"
+    },
+    "birthday": "1999-22-02",
+    "ip": "218.25.4.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Season type a less dark whatever. Attention scene control skin big.\nEat might growth popular seat including. South place quite show prevent week follow pull.",
+        "bio": "Avoid administration ahead financial him make skill. Scene your environment. Able view just."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
