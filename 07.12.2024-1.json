@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Adams",
+    "age": 95,
+    "address": {
+        "street": "Amanda Fork",
+        "city": "Port Amber",
+        "state": "Georgia",
+        "zip": "33319"
+    },
+    "contact": {
+        "phone": "+1-286-838-7145",
+        "servicePhone": "800212444"
+    },
+    "birthday": "1930-02-05",
+    "ip": "33.196.91.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen eye beyond wife star. Future south community gas machine. Serious participant so piece feel four cultural.",
+        "bio": "Certain indicate lose nature common manager. First window compare goal money.\nYet spend area happy happen. Around sit fall full enjoy us part. Include forward current worry account camera mother."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
