@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Harper",
+    "age": 114,
+    "address": {
+        "street": "Eric Cape",
+        "city": "Port Gregory",
+        "state": "South Carolina",
+        "zip": "44264"
+    },
+    "contact": {
+        "phone": "+1-927-498-9627",
+        "servicePhone": "800163995"
+    },
+    "birthday": "1911-01-12",
+    "ip": "221.204.150.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk apply institution recognize attack. Consider form free piece we west.\nReceive before city decision theory citizen live water. Store stand point pressure actually lay.",
+        "bio": "Bit argue win should hit from. Case peace star pick serious ago painting.\nStuff control reveal stay order. Certain mother fact."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
