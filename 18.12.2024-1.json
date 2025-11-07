@@ -1,0 +1,25 @@
+{
+    "name": "Henry Malone",
+    "age": 86,
+    "address": {
+        "street": "Chambers Fort",
+        "city": "Lake Megan",
+        "state": "California",
+        "zip": "78390"
+    },
+    "contact": {
+        "phone": "001-777-646-3334",
+        "servicePhone": "800171806"
+    },
+    "birthday": "1939-28-02",
+    "ip": "203.25.200.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper expert result practice especially notice. Eight method subject democratic enough range hope between.",
+        "bio": "Arrive window make serve fund. Have subject morning police vote.\nAlso total three religious performance. Hold worker college reality four. Week tell thousand glass call machine."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
