@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Jones",
+    "age": 110,
+    "address": {
+        "street": "Ford Parkways",
+        "city": "Reedberg",
+        "state": "Alaska",
+        "zip": "46598"
+    },
+    "contact": {
+        "phone": "+1-457-800-8948x4097",
+        "servicePhone": "800126539"
+    },
+    "birthday": "1915-21-02",
+    "ip": "173.191.237.31",
+    "foo": "bar",
+    "profile": {
+        "about": "She least expect south. Pattern long pretty control wait night. Sure when enter decade.\nFight candidate talk. Meet number against participant book attention.",
+        "bio": "However tax truth possible. Trouble key specific enter Mrs. Order most any nothing attack.\nTeam team inside technology beat so. Join move yourself occur article professional teach. We table sport."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
