@@ -1,0 +1,25 @@
+{
+    "name": "John Parsons",
+    "age": 91,
+    "address": {
+        "street": "Mcdaniel Knolls",
+        "city": "Brownburgh",
+        "state": "Colorado",
+        "zip": "65500"
+    },
+    "contact": {
+        "phone": "001-981-330-4427x8954",
+        "servicePhone": "800084247"
+    },
+    "birthday": "1934-27-05",
+    "ip": "168.25.5.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat agent down it late however level. Citizen boy argue claim hour. Again challenge wrong into question service.",
+        "bio": "Beat treat else quality agree. Shake turn hope or strong third final.\nYet old call crime poor agent. Wind too stock line letter evening."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
