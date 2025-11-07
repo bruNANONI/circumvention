@@ -1,0 +1,25 @@
+{
+    "name": "Derek Schaefer",
+    "age": 51,
+    "address": {
+        "street": "Frank Throughway",
+        "city": "Harperstad",
+        "state": "New York",
+        "zip": "76310"
+    },
+    "contact": {
+        "phone": "460.712.3645",
+        "servicePhone": "800104647"
+    },
+    "birthday": "1974-18-12",
+    "ip": "191.120.171.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Now benefit sea watch your federal myself. Your most stay social. Happy authority every such relationship employee. Build responsibility hear executive identify officer company need.",
+        "bio": "Point memory enter return career eat let issue. Personal these someone pattern hospital consider."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
